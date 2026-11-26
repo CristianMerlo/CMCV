@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suite Digital para Técnicos y Generador de Informes - Cristian Merlo</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css">
+    <link rel="stylesheet" type="text/css" href="../index.css">
+    <link rel="stylesheet" type="text/css" href="project-style.css">
+</head>
+<body>
+    <canvas id="circuit-bg"></canvas>
+
+    <div class="project-detail-container">
+        <div class="project-header">
+            <h1 class="project-title">Suite Digital para Técnicos y Generador de Informes Online</h1>
+            <div class="project-meta">
+                <span class="project-year"><i class="far fa-calendar-alt"></i> 2025 – 2026</span>
+                <div class="project-tags">
+                    <span>Mostaza</span>
+                    <span>PWA</span>
+                    <span>216 Locales</span>
+                    <span>Rondas Técnicas</span>
+                    <span>Operaciones</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="swiper project-carousel">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img src="../Images/suite-tecnica-pwa/portada.png" alt="Suite Digital para Técnicos">
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+
+        <div class="project-content">
+            <section class="project-description">
+                <h2>Descripción del Proyecto</h2>
+                <p>Ecosistema integral de aplicaciones web progresivas (PWA) diseñadas para digitalizar el trabajo diario de los técnicos de mantenimiento. Incluye la plataforma central de acceso, el Generador de Informes Técnicos Online, el Localizador de Locales con base de datos de 216 sucursales, el Generador de Cronogramas de Viajes, el módulo de gestión de horarios y la App de Registro de Rondas Técnicas para coordinar visitas y resumir novedades diarias vía Telegram.</p>
+            </section>
+
+            <section class="project-objectives">
+                <h2>Objetivos</h2>
+                <ul>
+                    <li>Estandarizar la emisión de informes técnicos y órdenes de trabajo desde dispositivos móviles en campo.</li>
+                    <li>Unificar el acceso a herramientas operativas, ubicación de 216 locales y planificación de viajes en un solo hub.</li>
+                    <li>Incorporar trazabilidad de rondas técnicas y gestión automatizada de horarios mensuales.</li>
+                    <li>Asegurar funcionamiento ágil en campo mediante arquitectura PWA con soporte offline.</li>
+                </ul>
+            </section>
+
+            <section class="project-results">
+                <h2>Resultados</h2>
+                <p>Se consolidó una suite operativa utilizada diariamente por el equipo técnico, reduciendo tiempos administrativos de carga de informes, mejorando la calidad de la documentación entregada a franquiciados y brindando visibilidad diaria de visitas y cobertura nacional.</p>
+            </section>
+
+            <section class="project-methodology">
+                <h2>Metodología Aplicada</h2>
+                <div class="methodology-timeline">
+                    <div class="timeline-container">
+                        <div class="phase-item">
+                            <div class="phase-icon"><i class="fas fa-mobile-alt"></i></div>
+                            <h3 class="phase-title">Arquitectura PWA</h3>
+                            <p class="phase-description">Diseño modular en HTML/CSS/JS con Service Worker y Manifest para uso directo desde celulares.</p>
+                        </div>
+                        <div class="phase-item">
+                            <div class="phase-icon"><i class="fas fa-file-alt"></i></div>
+                            <h3 class="phase-title">Informes v13.10</h3>
+                            <p class="phase-description">Iteración continua junto a técnicos en campo para estandarizar reportes y evidencias.</p>
+                        </div>
+                        <div class="phase-item">
+                            <div class="phase-icon"><i class="fas fa-map-marked-alt"></i></div>
+                            <h3 class="phase-title">Cobertura y Rondas</h3>
+                            <p class="phase-description">Integración del localizador de 216 locales, cronogramas de viaje y registro de rondas técnicas con resumen en Telegram.</p>
+                        </div>
+                        <div class="phase-item">
+                            <div class="phase-icon"><i class="fas fa-rocket"></i></div>
+                            <h3 class="phase-title">Adopción</h3>
+                            <p class="phase-description">Despliegue progresivo en el equipo técnico con soporte continuo y mejoras basadas en uso real.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div class="back-to-portfolio">
+            <a href="../index.html" class="back-btn">
+                <i class="fas fa-arrow-left"></i> Volver al Portafolio
+            </a>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+    <script>
+        new Swiper('.project-carousel', { loop: false, pagination: { el: '.swiper-pagination', clickable: true } });
+    </script>
+</body>
+</html>

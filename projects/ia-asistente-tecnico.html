@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IA Aplicada y Asistente Técnico Offline - Cristian Merlo</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css">
+    <link rel="stylesheet" type="text/css" href="../index.css">
+    <link rel="stylesheet" type="text/css" href="project-style.css">
+</head>
+<body>
+    <canvas id="circuit-bg"></canvas>
+
+    <div class="project-detail-container">
+        <div class="project-header">
+            <h1 class="project-title">IA Aplicada y Asistente Técnico Offline</h1>
+            <div class="project-meta">
+                <span class="project-year"><i class="far fa-calendar-alt"></i> 2026</span>
+                <div class="project-tags">
+                    <span>Mostaza</span>
+                    <span>IA Generativa</span>
+                    <span>491 Fichas</span>
+                    <span>827 Informes JSONL</span>
+                    <span>Offline</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="swiper project-carousel">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img src="../Images/ia-asistente-tecnico/portada.png" alt="IA Aplicada y Asistente Técnico Offline">
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+
+        <div class="project-content">
+            <section class="project-description">
+                <h2>Descripción del Proyecto</h2>
+                <p>Iniciativa de gestión del conocimiento e Inteligencia Artificial aplicada al mantenimiento de redes de franquicias. Combina un asistente técnico offline con 491 fichas estructuradas de 13 equipos críticos (incrustable en la PWA de los técnicos), un corpus consolidado de 827 informes técnicos convertidos a JSONL para entrenamiento de modelos de IA, y un sistema de historial de mantenimiento por franquicia preparado para consulta por agentes inteligentes.</p>
+            </section>
+
+            <section class="project-objectives">
+                <h2>Objetivos</h2>
+                <ul>
+                    <li>Poner el conocimiento técnico de 13 familias de equipos al alcance del técnico en campo, incluso sin conexión a internet.</li>
+                    <li>Transformar cientos de informes PDF históricos en un dataset estructurado (JSONL) listo para entrenar y ajustar modelos de IA.</li>
+                    <li>Centralizar el historial de mantenimiento por franquicia para acelerar diagnósticos y reducir recurrencia de fallas.</li>
+                    <li>Integrar agentes de IA como apoyo operativo en la gestión diaria del departamento.</li>
+                </ul>
+            </section>
+
+            <section class="project-results">
+                <h2>Resultados</h2>
+                <p>Se construyó una base de conocimiento viva y escalable con 491 fichas técnicas consultables offline y 827 informes normalizados, sentando las bases para diagnóstico asistido por IA y capacitación acelerada de nuevos técnicos.</p>
+            </section>
+
+            <section class="project-methodology">
+                <h2>Metodología Aplicada</h2>
+                <div class="methodology-timeline">
+                    <div class="timeline-container">
+                        <div class="phase-item">
+                            <div class="phase-icon"><i class="fas fa-file-pdf"></i></div>
+                            <h3 class="phase-title">Extracción</h3>
+                            <p class="phase-description">Procesamiento automatizado de 827 informes técnicos en PDF (mantenimiento, agua, auditorías).</p>
+                        </div>
+                        <div class="phase-item">
+                            <div class="phase-icon"><i class="fas fa-project-diagram"></i></div>
+                            <h3 class="phase-title">Estructuración</h3>
+                            <p class="phase-description">Generación de corpus JSONL y catalogación de 491 fichas técnicas de 13 equipos.</p>
+                        </div>
+                        <div class="phase-item">
+                            <div class="phase-icon"><i class="fas fa-robot"></i></div>
+                            <h3 class="phase-title">Motor Offline</h3>
+                            <p class="phase-description">Asistente técnico embebible en la PWA para consultas rápidas en locales sin señal.</p>
+                        </div>
+                        <div class="phase-item">
+                            <div class="phase-icon"><i class="fas fa-brain"></i></div>
+                            <h3 class="phase-title">Agentes IA</h3>
+                            <p class="phase-description">Historial por franquicia e instrucciones estructuradas para consulta asistida por IA.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div class="back-to-portfolio">
+            <a href="../index.html" class="back-btn">
+                <i class="fas fa-arrow-left"></i> Volver al Portafolio
+            </a>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+    <script>
+        new Swiper('.project-carousel', { loop: false, pagination: { el: '.swiper-pagination', clickable: true } });
+    </script>
+</body>
+</html>

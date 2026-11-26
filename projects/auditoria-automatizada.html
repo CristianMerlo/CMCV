@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automatización de Auditoría, Repuestos y Firma Digital - Cristian Merlo</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css">
+    <link rel="stylesheet" type="text/css" href="../index.css">
+    <link rel="stylesheet" type="text/css" href="project-style.css">
+</head>
+<body>
+    <canvas id="circuit-bg"></canvas>
+
+    <div class="project-detail-container">
+        <div class="project-header">
+            <h1 class="project-title">Automatización de Auditoría, Repuestos y Firma Digital</h1>
+            <div class="project-meta">
+                <span class="project-year"><i class="far fa-calendar-alt"></i> 2026</span>
+                <div class="project-tags">
+                    <span>Mostaza</span>
+                    <span>Auditoría</span>
+                    <span>NetSuite ETL</span>
+                    <span>Visión Computacional</span>
+                    <span>Python</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="swiper project-carousel">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img src="../Images/auditoria-automatizada/portada.png" alt="Automatización de Auditoría, Repuestos y Firma Digital">
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+
+        <div class="project-content">
+            <section class="project-description">
+                <h2>Descripción del Proyecto</h2>
+                <p>Conjunto de módulos automatizados para el control administrativo y técnico de la red de franquicias. Abarca la auditoría mensual automatizada de horas técnicas con conciliación nocturna, el cruce mensual de repuestos facturados en NetSuite contra evidencia real de mantenimiento (clasificación A/B), la PWA de auditoría técnica en sitio y un módulo de firma digital de PDFs en macOS que utiliza visión computacional y PDFKit nativo para validar informes técnicos.</p>
+            </section>
+
+            <section class="project-objectives">
+                <h2>Objetivos</h2>
+                <ul>
+                    <li>Automatizar la conciliación mensual de horas técnicas y eliminar errores manuales de control.</li>
+                    <li>Cruzar ventas de repuestos (NetSuite) contra informes de mantenimiento para detectar desvíos y faltantes de evidencia.</li>
+                    <li>Agilizar la validación y firma masiva de informes técnicos en PDF mediante detección automática de coordenadas.</li>
+                    <li>Estandarizar los criterios de auditoría técnica en visitas a locales franquiciados.</li>
+                </ul>
+            </section>
+
+            <section class="project-results">
+                <h2>Resultados</h2>
+                <p>Se redujeron drásticamente las horas dedicadas a controles administrativos repetitivos, aumentando la precisión en la trazabilidad de repuestos y horas facturadas, y logrando un flujo de validación documental ágil y auditable.</p>
+            </section>
+
+            <section class="project-methodology">
+                <h2>Metodología Aplicada</h2>
+                <div class="methodology-timeline">
+                    <div class="timeline-container">
+                        <div class="phase-item">
+                            <div class="phase-icon"><i class="fas fa-clock"></i></div>
+                            <h3 class="phase-title">Auditoría de Horas</h3>
+                            <p class="phase-description">Pipelines automatizados con reglas operativas y conciliación nocturna mensual.</p>
+                        </div>
+                        <div class="phase-item">
+                            <div class="phase-icon"><i class="fas fa-boxes"></i></div>
+                            <h3 class="phase-title">Cruce de Repuestos</h3>
+                            <p class="phase-description">ETL Python que contrasta registros NetSuite contra evidencia técnica de mantenimiento.</p>
+                        </div>
+                        <div class="phase-item">
+                            <div class="phase-icon"><i class="fas fa-file-signature"></i></div>
+                            <h3 class="phase-title">Firma Digital</h3>
+                            <p class="phase-description">Detección de zonas de firma con visión computacional e inserción nativa vía PDFKit.</p>
+                        </div>
+                        <div class="phase-item">
+                            <div class="phase-icon"><i class="fas fa-clipboard-check"></i></div>
+                            <h3 class="phase-title">Control Técnico</h3>
+                            <p class="phase-description">PWA de auditoría técnica para relevamientos estructurados en locales.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div class="back-to-portfolio">
+            <a href="../index.html" class="back-btn">
+                <i class="fas fa-arrow-left"></i> Volver al Portafolio
+            </a>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+    <script>
+        new Swiper('.project-carousel', { loop: false, pagination: { el: '.swiper-pagination', clickable: true } });
+    </script>
+</body>
+</html>

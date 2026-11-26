@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Monitoreo de Cafeteras - Cristian Merlo</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css">
+    <link rel="stylesheet" type="text/css" href="../index.css">
+    <link rel="stylesheet" type="text/css" href="project-style.css">
+</head>
+<body>
+    <canvas id="circuit-bg"></canvas>
+
+    <div class="project-detail-container">
+        <div class="project-header">
+            <h1 class="project-title">Dashboard de Monitoreo de Cafeteras</h1>
+            <div class="project-meta">
+                <span class="project-year"><i class="far fa-calendar-alt"></i> 2026</span>
+                <div class="project-tags">
+                    <span>Mostaza</span>
+                    <span>Analytics</span>
+                    <span>ETL Python</span>
+                    <span>Calidad de Agua</span>
+                    <span>108 Equipos</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="swiper project-carousel">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img src="../Images/dashboard-cafeteras/portada.png" alt="Dashboard de Monitoreo de Cafeteras">
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+
+        <div class="project-content">
+            <section class="project-description">
+                <h2>Descripción del Proyecto</h2>
+                <p>Desarrollo de un dashboard interactivo para el monitoreo integral de 108 cafeteras comerciales (Cimbali y Melitta) distribuidas en la red de locales. El sistema integra un pipeline ETL en Python que extrae datos desde Google Sheets, los normaliza en formato JSON y alimenta una interfaz web con semáforos automáticos de calidad de agua (PPM), estado de filtros y alertas preventivas, además de exportación directa a Excel.</p>
+            </section>
+
+            <section class="project-objectives">
+                <h2>Objetivos</h2>
+                <ul>
+                    <li>Centralizar en tiempo real el estado operativo de 108 cafeteras críticas en toda la red.</li>
+                    <li>Automatizar el control de calidad de agua (PPM) y recambio de filtros mediante semáforos de alerta.</li>
+                    <li>Eliminar la consolidación manual de planillas con un pipeline ETL reproducible.</li>
+                    <li>Facilitar la toma de decisiones preventivas para reducir fallas por sarro y paradas de equipo.</li>
+                </ul>
+            </section>
+
+            <section class="project-results">
+                <h2>Resultados</h2>
+                <p>Se logró visibilidad completa del parque de cafeteras con actualización automatizada y trazabilidad por local, región y marca de equipo. El sistema permitió anticipar recambios de filtros, priorizar intervenciones técnicas según criticidad y estandarizar reportes ejecutivos exportables en un clic.</p>
+            </section>
+
+            <section class="project-methodology">
+                <h2>Metodología Aplicada</h2>
+                <div class="methodology-timeline">
+                    <div class="timeline-container">
+                        <div class="phase-item">
+                            <div class="phase-icon"><i class="fas fa-database"></i></div>
+                            <h3 class="phase-title">Ingesta ETL</h3>
+                            <p class="phase-description">Conexión a Google Sheets mediante scripts Python para extracción, limpieza y normalización de datos.</p>
+                        </div>
+                        <div class="phase-item">
+                            <div class="phase-icon"><i class="fas fa-tint"></i></div>
+                            <h3 class="phase-title">Reglas de Alerta</h3>
+                            <p class="phase-description">Definición de umbrales de PPM y ciclos de filtros con semáforos automáticos por equipo.</p>
+                        </div>
+                        <div class="phase-item">
+                            <div class="phase-icon"><i class="fas fa-chart-line"></i></div>
+                            <h3 class="phase-title">Visualización</h3>
+                            <p class="phase-description">Interfaz web interactiva con filtros por región, estado y exportación directa a Excel.</p>
+                        </div>
+                        <div class="phase-item">
+                            <div class="phase-icon"><i class="fas fa-sync-alt"></i></div>
+                            <h3 class="phase-title">Despliegue</h3>
+                            <p class="phase-description">Publicación continua y automatización de actualizaciones para seguimiento gerencial.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div class="back-to-portfolio">
+            <a href="../index.html" class="back-btn">
+                <i class="fas fa-arrow-left"></i> Volver al Portafolio
+            </a>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+    <script>
+        new Swiper('.project-carousel', { loop: false, pagination: { el: '.swiper-pagination', clickable: true } });
+    </script>
+</body>
+</html>

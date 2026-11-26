@@ -165,12 +165,47 @@ h3 {
 }
 
 .content {
-  padding: 25px;
+  padding: 30px 25px 25px;
   background-color: #1e293b;
   position: relative;
   border-radius: 10px;
   box-shadow: 0 5px 15px rgba(0,0,0,0.3);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.card-header-row h2 {
+  margin-bottom: 0;
+}
+
+.company-logos {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.company-logo {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  padding: 5px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.company-logo:hover {
+  transform: scale(1.1);
+  background: rgba(255, 255, 255, 0.14);
 }
 
 .content:hover {
@@ -330,6 +365,11 @@ h3 {
 }
 
 .contacto-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
   text-align: center;
   margin: 3em auto 2em;
   padding: 20px;
@@ -376,6 +416,33 @@ h3 {
 
 .btn.linkedin i {
   margin-right: 10px;
+}
+
+.btn.pdf-btn {
+  background: rgba(30, 41, 59, 0.9);
+  color: #f1f5f9;
+  border: 1px solid rgba(77, 148, 255, 0.5);
+  border-radius: 25px;
+  font-size: 1.1em;
+  padding: 13px 28px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.btn.pdf-btn:hover {
+  background: rgba(77, 148, 255, 0.2);
+  border-color: #60a5fa;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(77, 148, 255, 0.35);
+}
+
+.btn.pdf-btn i {
+  margin-right: 10px;
+  color: #60a5fa;
 }
 
 .projects-container {
@@ -550,7 +617,53 @@ body > *:not(#circuit-bg) {
   z-index: 1;
 }
 
+.content ul {
+  margin-top: 16px;
+  padding-left: 20px;
+}
+
+.content ul li {
+  margin-bottom: 8px;
+  color: #cbd5e1;
+}
+
 @media (max-width: 768px) {
+  .timeline {
+    padding: 1.5em 0;
+  }
+
+  .timeline::after {
+    left: 20px;
+  }
+
+  .container {
+    width: auto;
+    left: 0 !important;
+    padding: 15px 15px 15px 45px;
+    margin-bottom: 30px;
+  }
+
+  .container::after {
+    left: 10px;
+    right: auto;
+  }
+
+  .left::before,
+  .right::before {
+    left: 38px;
+    right: auto;
+    border-width: 7px 7px 7px 0;
+    border-color: transparent #1e293b transparent transparent;
+  }
+
+  .left .date,
+  .right .date {
+    left: 55px;
+    right: auto;
+    font-size: 0.9em;
+    padding: 6px 12px;
+  }
+
   .projects-container {
     grid-template-columns: 1fr;
     padding: 0 15px;
